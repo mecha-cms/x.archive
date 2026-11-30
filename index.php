@@ -82,7 +82,7 @@ namespace x\archive {
             if ($sub !== \basename($path)) {
                 return $content;
             }
-            return \Hook::fire('route.archive', [$content, \dirname($path) . '/' . $part, $query, $hash]);
+            return \Hook::hit('route.archive', [$content, \dirname($path) . '/' . $part, $query, $hash]);
         }
         return $content;
     }
