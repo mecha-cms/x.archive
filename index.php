@@ -26,7 +26,7 @@ namespace x\archive {
                 if ($name = $state->q('archive.name')) {
                     \lot('page', $page = new \Page($file));
                     $chunk = $state->x->archive->lot->chunk ?? $page->chunk ?? 5;
-                    $sort = \array_replace([-1, 'time'], (array) ($page->sort ?? []), (array) ($state->x->archive->lot->sort ?? []));
+                    $sort = \patch([-1, 'time'], (array) ($page->sort ?? []), (array) ($state->x->archive->lot->sort ?? []));
                     if ($pages = $page->children($x, 0)) {
                         $pages = $pages->is(function ($v) use ($name) {
                             return 0 === \strpos(\strtr($v->time . '-', [
