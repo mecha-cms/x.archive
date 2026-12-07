@@ -45,6 +45,9 @@ namespace x\archive {
                     } else {
                         \lot('t')[] = $a[0];
                     }
+                    if ($at > 0) {
+                        \lot('t')[] = \i('Page %d', [$part]);
+                    }
                     $pager = \Pager::from($pages);
                     $pager->path = $path . '/' . $sub . '/' . $name;
                     \lot('pager', $pager = $pager->chunk($chunk, $at));
