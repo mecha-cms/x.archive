@@ -11,7 +11,7 @@ namespace {
 
 namespace x\archive {
     use DateTime, DateTimeZone;
-    use Hook, Page, Pager, Pages, State;
+    use Hook, Page, Pager, Pages, State, Time;
     use const D, LOT;
     use const EXTR_SKIP;
     use function _exist, _lot, i, q, x\page\part, x\page\x;
